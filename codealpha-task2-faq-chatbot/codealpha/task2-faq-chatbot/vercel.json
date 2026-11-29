@@ -1,0 +1,1 @@
+{"functions":{"api/index.py":{"includeFiles":"templates/**, static/**, app.py, chatbot.py, faqs.json"}}}
